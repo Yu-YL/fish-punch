@@ -1,0 +1,11 @@
+<!doctype html><html lang='zh-Hans'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'><title>小鱼出气筒 🐟</title><link rel='stylesheet' href='style.css'></head><body>
+<div id='app'>
+  <video id='camera' autoplay playsinline muted></video><canvas id='game'></canvas>
+  <div class='topbar'><div class='brand'>🐟 小鱼出气筒</div><div id='score'>0 / 10</div></div>
+  <div id='hint' class='hint'>把手放进镜头里，快速挥拳/拍击小鱼 ✨</div>
+  <div id='start' class='panel'><h1>今天也辛苦啦 🫧</h1><p>允许摄像头后，用手对着小鱼快速挥一下。<br>不用真的碰屏幕，也不要太用力哦。</p><button id='startBtn'>开始出气 🐟</button><small>摄像头画面只在你的浏览器本地处理，不会上传。</small></div>
+  <div id='finish' class='panel hidden'><h1>消气了吗宝 🥺</h1><p>已经送走 10 条小鱼啦。</p><div class='actions'><button id='againBtn'>还没 😤 再来10只</button><button id='doneBtn' class='secondary'>消气啦 💗</button></div></div>
+  <div id='done' class='panel hidden'><h1>好耶 💗</h1><p>那今天就对自己温柔一点。</p><button id='restartBtn'>再玩一次</button></div>
+  <div id='status' class='status'>准备中…</div>
+</div>
+<script type='module' src='game.js'></script></body></html>
