@@ -1,11 +1,10 @@
-<!doctype html><html lang='zh-Hans'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'><title>小鱼出气筒 🐟</title><link rel='stylesheet' href='style.css'></head><body>
-<div id='app'>
-  <video id='camera' autoplay playsinline muted></video><canvas id='game'></canvas>
-  <div class='topbar'><div class='brand'>🐟 小鱼出气筒</div><div id='score'>0 / 10</div></div>
-  <div id='hint' class='hint'>把手放进镜头里，快速挥拳/拍击小鱼 ✨</div>
-  <div id='start' class='panel'><h1>今天也辛苦啦 🫧</h1><p>允许摄像头后，用手对着小鱼快速挥一下。<br>不用真的碰屏幕，也不要太用力哦。</p><button id='startBtn'>开始出气 🐟</button><small>摄像头画面只在你的浏览器本地处理，不会上传。</small></div>
-  <div id='finish' class='panel hidden'><h1>消气了吗宝 🥺</h1><p>已经送走 10 条小鱼啦。</p><div class='actions'><button id='againBtn'>还没 😤 再来10只</button><button id='doneBtn' class='secondary'>消气啦 💗</button></div></div>
-  <div id='done' class='panel hidden'><h1>好耶 💗</h1><p>那今天就对自己温柔一点。</p><button id='restartBtn'>再玩一次</button></div>
-  <div id='status' class='status'>准备中…</div>
-</div>
-<script type='module' src='game.js'></script></body></html>
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>小鱼出气筒 · Ocean Punch</title><link rel="stylesheet" href="style.css?v=6"></head><body>
+<main id="app"><video id="camera" autoplay playsinline muted></video><div id="world"></div><canvas id="hud"></canvas>
+<header><div class="brand"><b>OCEAN PUNCH</b><span>小鱼出气筒 · 今日份快乐</span></div><div class="controls"><button id="arBtn" class="glass" disabled>AR 模式</button><button id="muteBtn" class="glass">声音 ON</button></div></header>
+<div class="scorecard"><span>放走小鱼</span><strong id="score">0 <small>/ 10</small></strong><div class="track"><i id="progress"></i></div></div>
+<div id="hint">轻轻挥拳，让烦恼变成泡泡 🫧</div><div id="status" role="status">正在初始化游戏…</div><div id="combo" aria-live="polite"></div>
+<section id="start" class="panel"><div class="eyebrow">A LITTLE OCEAN FOR YOU</div><div class="emoji">🐡</div><h1>今天也辛苦啦</h1><p>把烦恼交给小鱼吧。<br>握拳轻轻挥动，击中小鱼就会变成泡泡。</p><button id="startBtn" class="primary">开启体感游戏</button><button id="mouseBtn" class="secondary">先用鼠标试玩</button><small>摄像头仅在本地处理。不需要碰屏幕或用力挥拳。</small></section>
+<section id="finish" class="panel hidden"><div class="emoji">🫧</div><h1>消气了吗宝 🥺</h1><p>已经送走 10 条小鱼啦。<br>今天的烦恼也一起游走了。</p><button id="againBtn" class="primary">还没 😤 再来 10 只</button><button id="doneBtn" class="secondary">消气啦 💗</button></section>
+<section id="done" class="panel hidden"><div class="emoji">💗</div><h1>好耶！</h1><p>那今天就对自己温柔一点。</p><button id="restartBtn" class="primary">再玩一次</button></section>
+</main><script defer src="game.js?v=6"></script></body></html>
